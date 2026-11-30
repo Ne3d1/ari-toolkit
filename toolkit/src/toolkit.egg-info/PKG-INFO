@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: toolkit
+Version: 1.2.0
+Summary: A collection of useful Python utilities
+Author: Tu nombre
+License-Expression: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: colorama
